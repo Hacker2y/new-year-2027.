@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b24">
+  <meta name="description" content="A beautiful interactive New Year 2027 celebration.">
+  <title>Welcome 2027 — A New Beginning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <header class="hero" id="home">
+    <nav class="topbar">
+      <a class="brand" href="#home"><span class="brand-mark"><i data-lucide="sparkles"></i></span> A moment to celebrate</a>
+      <div class="top-note">31 December 2026 · Kampala, Uganda</div>
+    </nav>
+    <div class="hero-content" id="heroContent">
+      <div class="eyebrow">THE FUTURE STARTS NOW</div>
+      <h1>Goodbye, 2026.<span>Hello, 2027.</span></h1>
+      <p class="hero-sub">A fresh page. A brighter horizon. And 365 new chances to make life extraordinary. Here's to everything beautiful that lies ahead.</p>
+      <div class="pill"><i data-lucide="map-pin"></i> Counting down to midnight · East Africa Time</div>
+      <div class="count-wrap">
+        <div class="count-label" id="countLabel">THE NEW YEAR BEGINS IN</div>
+        <div class="countdown" role="timer">
+          <div class="time-card"><strong id="days">00</strong><span>Days</span></div>
+          <div class="time-card"><strong id="hours">00</strong><span>Hours</span></div>
+          <div class="time-card"><strong id="minutes">00</strong><span>Minutes</span></div>
+          <div class="time-card"><strong id="seconds">00</strong><span>Seconds</span></div>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#wishes"><i data-lucide="gift"></i> Open your wishes</a>
+        <button class="btn btn-glass" id="shareTop"><i data-lucide="share-2"></i> Share the joy</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="wishes" id="wishes">
+      <div class="section-inner">
+        <div class="section-kicker">A LITTLE HOPE FOR THE YEAR AHEAD</div>
+        <h2 class="section-title">May 2027 bring you<br>the things that matter.</h2>
+        <p class="section-intro">Not just a year that passes, but a year that changes things for the better. May every new day bring a reason to believe, a reason to grow, and a reason to be grateful.</p>
+        <div class="wish-grid">
+          <article class="wish-card"><div class="wish-icon gold"><i data-lucide="sunrise"></i></div><h3>Peace</h3><p>May calm find you even in busy seasons, and may your heart always have a place to rest.</p></article>
+          <article class="wish-card"><div class="wish-icon pink"><i data-lucide="heart"></i></div><h3>Love</h3><p>May you be surrounded by genuine people, meaningful connections and kindness that feels like home.</p></article>
+          <article class="wish-card"><div class="wish-icon blue"><i data-lucide="rocket"></i></div><h3>New opportunities</h3><p>May doors open, bold ideas take flight and the courage to begin meet the chance to succeed.</p></article>
+          <article class="wish-card"><div class="wish-icon purple"><i data-lucide="mountain"></i></div><h3>Strength</h3><p>May challenges teach you, setbacks refine you, and every step forward remind you how far you've come.</p></article>
+          <article class="wish-card"><div class="wish-icon green"><i data-lucide="sprout"></i></div><h3>Growth</h3><p>May your hard work bear fruit, your gifts find purpose, and your dreams grow into something real.</p></article>
+          <article class="wish-card"><div class="wish-icon orange"><i data-lucide="stars"></i></div><h3>Abundant joy</h3><p>May laughter come often, beautiful surprises find you, and ordinary moments become treasured memories.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="reflection-section"><div class="section-inner">
+      <div class="feature">
+        <div class="feature-image" role="img" aria-label="Festive celebration lights"></div>
+        <div class="feature-copy">
+          <div class="section-kicker">A NOTE FOR YOUR NEXT CHAPTER</div>
+          <h2 class="section-title">Take the lessons.<br>Leave the weight.</h2>
+          <p>Carry forward the memories that make you smile and the lessons that made you wiser. Release what you cannot change. Give yourself permission to begin again, dream bigger and celebrate every bit of progress.</p>
+          <blockquote class="quote">“May your prayers find answers, your efforts find reward, and your days find more light.”</blockquote>
+          <p>Whatever this year brings, may you meet it with courage, gratitude and hope.</p>
+        </div>
+      </div>
+    </div></section>
+    <section class="finale"><div class="section-inner">
+      <div class="section-kicker">HERE'S TO NEW BEGINNINGS</div>
+      <h2>Make it<br>unforgettable.</h2>
+      <p>May 2027 be filled with unexpected blessings, meaningful achievements, good health, loyal friendships and moments that remind you how wonderful life can be.</p>
+      <button class="btn btn-primary" id="shareBottom"><i data-lucide="send"></i> Send these wishes</button>
+    </div></section>
+  </main>
+  <footer>Made to share a little light. ✦ Happy New Year 2027</footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/countdown.js"></script>
+  <script src="js/fireworks.js"></script>
+  <script src="js/share.js"></script>
+  <script>if (window.lucide) lucide.createIcons();</script>
+</body>
+</html>
