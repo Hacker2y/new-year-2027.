@@ -19,8 +19,8 @@
     });
     if (left === 0) {
       const label = document.getElementById("countLabel");
-      const hero = document.getElementById("heroContent");
-      if (label) label.textContent = "A BRAND-NEW YEAR IS HERE!";
+      const hero = document.getElementById("top");
+      if (label) label.textContent = "A BRAND-NEW YEAR IS HERE";
       if (hero) hero.classList.add("celebrating");
       if (!celebrated) {
         celebrated = true;
