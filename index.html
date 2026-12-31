@@ -1,84 +1,11 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090b24">
-  <meta name="description" content="A beautiful interactive New Year 2027 celebration.">
-  <title>Welcome 2027 — A New Beginning</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <script src="https://unpkg.com/lucide@latest"></script>
-</head>
-<body>
-  <canvas id="fireworks" aria-hidden="true"></canvas>
-  <header class="hero" id="home">
-    <nav class="topbar">
-      <a class="brand" href="#home"><span class="brand-mark"><i data-lucide="sparkles"></i></span> A moment to celebrate</a>
-      <div class="top-note">31 December 2026 · Kampala, Uganda</div>
-    </nav>
-    <div class="hero-content" id="heroContent">
-      <div class="eyebrow">THE FUTURE STARTS NOW</div>
-      <h1>Goodbye, 2026.<span>Hello, 2027.</span></h1>
-      <p class="hero-sub">A fresh page. A brighter horizon. And 365 new chances to make life extraordinary. Here's to everything beautiful that lies ahead.</p>
-      <div class="pill"><i data-lucide="map-pin"></i> Counting down to midnight · East Africa Time</div>
-      <div class="count-wrap">
-        <div class="count-label" id="countLabel">THE NEW YEAR BEGINS IN</div>
-        <div class="countdown" role="timer">
-          <div class="time-card"><strong id="days">00</strong><span>Days</span></div>
-          <div class="time-card"><strong id="hours">00</strong><span>Hours</span></div>
-          <div class="time-card"><strong id="minutes">00</strong><span>Minutes</span></div>
-          <div class="time-card"><strong id="seconds">00</strong><span>Seconds</span></div>
-        </div>
-      </div>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#wishes"><i data-lucide="gift"></i> Open your wishes</a>
-        <button class="btn btn-glass" id="shareTop"><i data-lucide="share-2"></i> Share the joy</button>
-      </div>
-    </div>
-  </header>
-  <main>
-    <section class="wishes" id="wishes">
-      <div class="section-inner">
-        <div class="section-kicker">A LITTLE HOPE FOR THE YEAR AHEAD</div>
-        <h2 class="section-title">May 2027 bring you<br>the things that matter.</h2>
-        <p class="section-intro">Not just a year that passes, but a year that changes things for the better. May every new day bring a reason to believe, a reason to grow, and a reason to be grateful.</p>
-        <div class="wish-grid">
-          <article class="wish-card"><div class="wish-icon gold"><i data-lucide="sunrise"></i></div><h3>Peace</h3><p>May calm find you even in busy seasons, and may your heart always have a place to rest.</p></article>
-          <article class="wish-card"><div class="wish-icon pink"><i data-lucide="heart"></i></div><h3>Love</h3><p>May you be surrounded by genuine people, meaningful connections and kindness that feels like home.</p></article>
-          <article class="wish-card"><div class="wish-icon blue"><i data-lucide="rocket"></i></div><h3>New opportunities</h3><p>May doors open, bold ideas take flight and the courage to begin meet the chance to succeed.</p></article>
-          <article class="wish-card"><div class="wish-icon purple"><i data-lucide="mountain"></i></div><h3>Strength</h3><p>May challenges teach you, setbacks refine you, and every step forward remind you how far you've come.</p></article>
-          <article class="wish-card"><div class="wish-icon green"><i data-lucide="sprout"></i></div><h3>Growth</h3><p>May your hard work bear fruit, your gifts find purpose, and your dreams grow into something real.</p></article>
-          <article class="wish-card"><div class="wish-icon orange"><i data-lucide="stars"></i></div><h3>Abundant joy</h3><p>May laughter come often, beautiful surprises find you, and ordinary moments become treasured memories.</p></article>
-        </div>
-      </div>
-    </section>
-    <section class="reflection-section"><div class="section-inner">
-      <div class="feature">
-        <div class="feature-image" role="img" aria-label="Festive celebration lights"></div>
-        <div class="feature-copy">
-          <div class="section-kicker">A NOTE FOR YOUR NEXT CHAPTER</div>
-          <h2 class="section-title">Take the lessons.<br>Leave the weight.</h2>
-          <p>Carry forward the memories that make you smile and the lessons that made you wiser. Release what you cannot change. Give yourself permission to begin again, dream bigger and celebrate every bit of progress.</p>
-          <blockquote class="quote">“May your prayers find answers, your efforts find reward, and your days find more light.”</blockquote>
-          <p>Whatever this year brings, may you meet it with courage, gratitude and hope.</p>
-        </div>
-      </div>
-    </div></section>
-    <section class="finale"><div class="section-inner">
-      <div class="section-kicker">HERE'S TO NEW BEGINNINGS</div>
-      <h2>Make it<br>unforgettable.</h2>
-      <p>May 2027 be filled with unexpected blessings, meaningful achievements, good health, loyal friendships and moments that remind you how wonderful life can be.</p>
-      <button class="btn btn-primary" id="shareBottom"><i data-lucide="send"></i> Send these wishes</button>
-    </div></section>
-  </main>
-  <footer>Made to share a little light. ✦ Happy New Year 2027</footer>
-  <div class="toast" id="toast" role="status"></div>
-  <script src="js/countdown.js"></script>
-  <script src="js/fireworks.js"></script>
-  <script src="js/share.js"></script>
-  <script>if (window.lucide) lucide.createIcons();</script>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080817"><meta name="description" content="A cinematic celebration of hope and new beginnings in 2027."><title>2027 — The Beginning of Something Beautiful</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head>
+<body><canvas id="fireworks" aria-hidden="true"></canvas><div class="grain" aria-hidden="true"></div>
+<header class="hero" id="top"><div class="hero-photo"></div><div class="hero-shade"></div><nav class="nav"><a class="wordmark" href="#top"><span>✳</span> A NEW CHAPTER <i>/ 2027</i></a><span class="nav-date">31 DECEMBER 2026 <b>·</b> KAMPALA, UGANDA</span></nav>
+<main class="hero-main"><p class="overline">THE NIGHT WE BEGIN AGAIN</p><h1>Make room<br>for <em>beautiful</em><br>things.</h1><p class="hero-copy">A whole new year is waiting. May it bring you closer to what matters, surprise you in the loveliest ways, and give you a thousand reasons to feel alive.</p><a class="discover" href="#wishes"><span>↓</span> STEP INTO 2027</a></main>
+<div class="hero-bottom"><span class="side-note">A YEAR OF POSSIBILITY</span><div class="countdown-panel"><p id="countLabel">THE COUNTDOWN TO A NEW BEGINNING</p><div class="countdown" role="timer"><div><strong id="days">00</strong><span>DAYS</span></div><b>:</b><div><strong id="hours">00</strong><span>HOURS</span></div><b>:</b><div><strong id="minutes">00</strong><span>MINUTES</span></div><b>:</b><div><strong id="seconds">00</strong><span>SECONDS</span></div></div></div><span class="side-note">LET THE MAGIC BEGIN</span></div></header>
+<section class="intro-section" id="wishes"><div class="section-top"><span>01 / THE WISHES</span><span>FOR THE YEAR AHEAD</span></div><div class="intro-heading"><p class="eyebrow">MORE THAN A NEW DATE</p><h2>May life meet you<br>with <em>kindness.</em></h2><p class="intro-text">May this be the year you look back on with a grateful heart. Not because every day was perfect, but because even ordinary days held something worth remembering.</p></div>
+<div class="wish-list"><article class="wish-row"><span class="wish-number">01</span><div><h3>Peace of mind</h3><p>May quiet confidence replace worry, and may you find calm even when life gets loud.</p></div><span class="wish-mark">✳</span></article><article class="wish-row"><span class="wish-number">02</span><div><h3>Love that feels like home</h3><p>May you know the warmth of genuine people, honest words and connections that make life richer.</p></div><span class="wish-mark">♡</span></article><article class="wish-row"><span class="wish-number">03</span><div><h3>Doors opening wide</h3><p>May the opportunities you have been hoping for find their way to you—and may courage help you walk through.</p></div><span class="wish-mark">↗</span></article><article class="wish-row"><span class="wish-number">04</span><div><h3>Strength for every season</h3><p>May you discover just how capable you are, and may every challenge leave you wiser, not smaller.</p></div><span class="wish-mark">✧</span></article><article class="wish-row"><span class="wish-number">05</span><div><h3>Growth with purpose</h3><p>May your effort become progress, your ideas become real, and your gifts make a difference.</p></div><span class="wish-mark">⌁</span></article><article class="wish-row"><span class="wish-number">06</span><div><h3>Joy in the little things</h3><p>May laughter come easily, good news arrive unexpectedly, and simple moments become treasured memories.</p></div><span class="wish-mark">☼</span></article></div></section>
+<section class="image-break"><div class="image-break-photo"></div><div class="image-break-overlay"></div><div class="image-break-copy"><span>THE BEAUTY OF BEGINNING AGAIN</span><p>There is something<br>beautiful about <em>another chance.</em></p></div><span class="image-caption">A MOMENT TO REMEMBER · 2027</span></section>
+<section class="letter-section"><div class="letter-image"><div></div><span class="image-stamp">A FRESH<br>CHAPTER<br>✳ 2027</span></div><div class="letter-copy"><p class="eyebrow">02 / A NOTE TO CARRY WITH YOU</p><h2>Keep the lessons.<br><em>Welcome the light.</em></h2><p>Take the memories that made you smile. Keep the lessons that helped you grow. Leave behind the things that no longer deserve a place in your next chapter.</p><p>Give yourself permission to start again, to dream without apology, and to celebrate progress—even when it comes one small step at a time.</p><blockquote>“May your heart stay hopeful, your path keep opening, and your days hold more beauty than you imagined.”</blockquote><span class="signature">Here's to you, and all that is still possible.</span></div></section>
+<section class="finale"><div class="finale-photo"></div><div class="finale-overlay"></div><div class="finale-content"><p class="eyebrow">03 / THE NEXT 365 DAYS</p><p class="finale-small">A TOAST TO NEW BEGINNINGS</p><h2>Hello,<br><em>2027.</em></h2><p class="finale-message">May it be meaningful. May it be magical. May it be yours.</p><div class="finale-rule">✳</div><p class="finale-wish">HAPPY NEW YEAR</p></div><span class="finale-corner">A NEW STORY STARTS HERE · 01.01.2027</span></section><footer>✳ &nbsp; MADE WITH HOPE &nbsp;·&nbsp; WELCOME 2027</footer><script src="js/countdown.js"></script><script src="js/fireworks.js"></script></body></html>
